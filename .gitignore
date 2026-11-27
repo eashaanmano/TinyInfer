@@ -1,0 +1,12 @@
+build*/
+checkpoints/
+data/
+models/
+results/demo/
+*.onnx
+*.tinf
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+compile_commands.json
